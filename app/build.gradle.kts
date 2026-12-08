@@ -10,11 +10,12 @@ val buildNumber = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
 
 android {
     namespace = "com.m7md.wallrotator"
-    // Android 15 (API 35): compile and target the same level
-    compileSdk = 35
+    // Media3 1.11.x requires compileSdk 36 (checkReleaseAarMetadata).
+    // compileSdk only decides which APIs the compiler knows; the app still targets Android 15.
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.m7md.wallrotator"
+        applicationId = "com.m7md.wallrotator" // same id as v1/v2 → installs as an update
         minSdk = 26                             // setFontVariationSettings (wght/wdth) needs API 26
         targetSdk = 35                          // Android 15: edge-to-edge enforced, safer intents, FGS rules
         versionCode = buildNumber
@@ -45,9 +46,19 @@ android {
 
     buildFeatures { compose = true }
 
-    // Android 15 devices may use 16 KB memory pages: keep native libs uncompressed and page-aligned
     packaging {
+        // Android 15 devices may use 16 KB memory pages: keep native libs uncompressed and page-aligned
         jniLibs { useLegacyPackaging = false }
+        // Duplicate license / multi-release metadata shipped by several libraries
+        resources {
+            excludes += setOf(
+                "/META-INF/{AL2.0,LGPL2.1}",
+                "/META-INF/LICENSE*",
+                "/META-INF/NOTICE*",
+                "/META-INF/versions/9/OSGI-INF/MANIFEST.MF",
+                "/META-INF/versions/9/previous-compilation-data.bin",
+            )
+        }
     }
 
     lint {
@@ -70,6 +81,7 @@ dependencies {
 
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.lifecycle.service)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.kotlinx.serialization.json)
 
@@ -79,6 +91,7 @@ dependencies {
     implementation(libs.androidx.media3.exoplayer)
     implementation(libs.androidx.media3.effect)
     implementation(libs.androidx.media3.common)
+    implementation(libs.androidx.exifinterface)
 
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)

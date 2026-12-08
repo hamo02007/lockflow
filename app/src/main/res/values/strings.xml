@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دوّارة الخلفيات</string>
+    <string name="wallpaper_description">خلفيات بتتبدّل لوحدها مع ساعة قفل بتصممها بنفسك</string>
+    <string name="notification_listener_label">تحريك ساعة القفل عند وصول الإشعارات</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">الخلفيات</string>
+    <string name="nav_clock">ساعة القفل</string>
+    <string name="nav_setup">الإعداد</string>
+
+    <!-- Common -->
+    <string name="action_add_media">إضافة صور وفيديوهات</string>
+    <string name="action_apply">تطبيق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_clear_all">مسح الكل</string>
+    <string name="action_delete">امسح</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="status_done">متفعّل</string>
+    <string name="status_needed">محتاج تفعيل</string>
+
+    <!-- Library -->
+    <string name="library_title">الخلفيات</string>
+    <string name="library_subtitle">صورك وفيديوهاتك بتتبدّل على شاشة القفل لوحدها</string>
+    <string name="library_section_title">مكتبة الخلفيات</string>
+    <string name="library_count">%1$d من %2$d</string>
+    <string name="library_limits_hint">من %1$d لـ %2$d ملف (JPG / PNG / MP4). اضغط على أي خلفية للخيارات.</string>
+    <string name="library_empty_title">لسه مفيش خلفيات</string>
+    <string name="library_empty_body">اضغط «إضافة صور وفيديوهات» واختار 3 ملفات على الأقل</string>
+    <string name="library_cleared">اتمسحت كل الخلفيات ووقف التبديل</string>
+    <string name="cd_wallpaper">خلفية رقم %1$d</string>
+    <string name="cd_current_wallpaper">الخلفية المعروضة دلوقتي</string>
+    <string name="cd_video">فيديو</string>
+    <string name="clear_dialog_title">مسح كل الخلفيات؟</string>
+    <string name="clear_dialog_body">هتتمسح النسخ اللي جوه التطبيق بس، والملفات الأصلية في المعرض مش هتتأثر.</string>
+
+    <!-- Import -->
+    <string name="import_added">اتضاف %1$d</string>
+    <string name="import_over_limit">%1$d زيادة عن الحد الأقصى</string>
+    <string name="import_unsupported">%1$d نوعه مش مدعوم</string>
+    <string name="import_too_large">%1$d حجمه كبير جدًا</string>
+    <string name="import_failed">%1$d فشل نسخه</string>
+
+    <!-- Rotation -->
+    <string name="rotation_title">التبديل التلقائي</string>
+    <string name="rotation_subtitle">بيغيّر خلفية شاشة القفل في المعاد اللي تختاره</string>
+    <string name="rotation_enabled">تشغيل التبديل</string>
+    <string name="rotation_next_at">التغيير الجاي: %1$s</string>
+    <string name="rotation_status_screen_on">بيتغيّر كل ما الشاشة تنوّر</string>
+    <string name="rotation_every">غيّر كل</string>
+    <string name="rotation_order">ترتيب العرض</string>
+    <string name="rotation_needs_minimum">محتاج 3 خلفيات على الأقل علشان التبديل يشتغل</string>
+    <string name="rotation_stopped_below_minimum">وقّفت التبديل لأن الخلفيات بقت أقل من 3</string>
+    <string name="rotation_short_interval_hint">للمدد الأقل من 15 دقيقة: فعّل «المنبّهات والتذكيرات» من صفحة الإعداد علشان التوقيت يبقى مظبوط.</string>
+    <string name="rotate_now">غيّر دلوقتي</string>
+    <string name="interval_1">دقيقة</string>
+    <string name="interval_60">ساعة</string>
+    <string name="interval_minutes">%1$d دقيقة</string>
+    <string name="interval_custom_label">مدة تانية بالدقايق (1 – 1440)</string>
+    <string name="interval_custom_selected">كل %1$d دقيقة</string>
+    <string name="interval_invalid">اكتب رقم من 1 لـ 1440</string>
+    <string name="trigger_screen_on">مع كل فتح للشاشة</string>
+    <string name="mode_sequential">بالترتيب</string>
+    <string name="mode_shuffle">عشوائي</string>
+    <string name="mode_sequential_hint">بيمشي على أرقام الخلفيات بالترتيب</string>
+    <string name="mode_shuffle_hint">عشوائي من غير تكرار لحد ما كل الخلفيات تتعرض</string>
+
+    <!-- Tile sheet -->
+    <string name="sheet_title">الخلفية رقم %1$d</string>
+    <string name="sheet_show_now">اعرضها دلوقتي</string>
+    <string name="sheet_move_earlier">قدّمها خطوة</string>
+    <string name="sheet_move_later">أخّرها خطوة</string>
+    <string name="sheet_remove">امسحها</string>
+
+    <!-- Clock -->
+    <string name="preview_notifications">جرّب وصول إشعارات</string>
+    <string name="preview_notifications_hint">شوف الساعة وهي بتطلع لفوق وتصغر</string>
+    <string name="preview_fake_notification">إشعار تجريبي %1$d</string>
+    <string name="cd_preview_background">الخلفية الحالية</string>
+    <string name="clock_layout_title">شكل الساعة</string>
+    <string name="layout_horizontal">رقمية أفقية</string>
+    <string name="layout_vertical">رقمية رأسية</string>
+    <string name="layout_analog_classic">عقارب كلاسيك</string>
+    <string name="layout_analog_minimal">عقارب بسيطة</string>
+    <string name="layout_dual">ساعتين</string>
+    <string name="clock_secondary_zone">المدينة التانية</string>
+    <string name="zone_mecca">مكة</string>
+    <string name="zone_dubai">دبي</string>
+    <string name="zone_cairo">القاهرة</string>
+    <string name="zone_istanbul">إسطنبول</string>
+    <string name="zone_london">لندن</string>
+    <string name="zone_paris">باريس</string>
+    <string name="zone_new_york">نيويورك</string>
+    <string name="zone_los_angeles">لوس أنجلوس</string>
+    <string name="zone_tokyo">طوكيو</string>
+    <string name="clock_font_title">الخط</string>
+    <string name="clock_font_hint">أسماء أنماط الآيفون، بخطوط مجانية شبهها</string>
+    <string name="font_bold">Bold</string>
+    <string name="font_light">Light</string>
+    <string name="font_rounded">Rounded</string>
+    <string name="font_stencil">Stencil</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_serif_heavy">Serif Heavy</string>
+    <string name="font_slab">Slab</string>
+    <string name="font_rails">Rails</string>
+    <string name="clock_weight">سُمك الخط</string>
+    <string name="clock_stretch">تمدد الأرقام</string>
+    <string name="clock_look_title">الحجم واللون</string>
+    <string name="clock_size">الحجم</string>
+    <string name="clock_opacity">الشفافية</string>
+    <string name="clock_color">اللون</string>
+    <string name="cd_color_swatch">لون الساعة</string>
+    <string name="clock_position_title">مكان الساعة</string>
+    <string name="clock_position_x">أفقي (X)</string>
+    <string name="clock_position_y">رأسي (Y)</string>
+    <string name="clock_time_title">الوقت</string>
+    <string name="clock_show_seconds">إظهار الثواني</string>
+    <string name="clock_second_hand">حركة عقرب الثواني</string>
+    <string name="second_hand_sweep">ناعمة (Sweep)</string>
+    <string name="second_hand_tick">متقطعة (Tick)</string>
+    <string name="second_hand_analog_only">حركة العقرب بتشتغل مع ساعات العقارب بس</string>
+    <string name="clock_show_date">إظهار التاريخ</string>
+    <string name="clock_24h">نظام 24 ساعة</string>
+    <string name="clock_notifications_title">الإشعارات</string>
+    <string name="clock_react_notifications">حرّك الساعة لما توصل إشعارات</string>
+    <string name="clock_react_notifications_hint">بتطلع لفوق وتصغر لـ 75% بحركة زنبركية، وترجع لما الإشعارات تتمسح</string>
+    <string name="clock_reset">رجّع الإعدادات الأصلية</string>
+    <string name="clock_reset_done">رجعت الساعة لإعداداتها الأصلية</string>
+
+    <!-- Setup -->
+    <string name="setup_title">الإعداد</string>
+    <string name="setup_subtitle">خطوات بضغطة زر علشان كل حاجة تشتغل</string>
+    <string name="setup_wallpaper_title">1. الخلفية الحية</string>
+    <string name="setup_wallpaper_body">التطبيق بيرسم الخلفية والساعة بنفسه، فلازم تختاره كخلفية حية. اختار «الشاشة الرئيسية وشاشة القفل» لو ظهرلك السؤال.</string>
+    <string name="setup_wallpaper_action">اختار الخلفية الحية</string>
+    <string name="setup_lock_active">شاشة القفل: شغّالة</string>
+    <string name="setup_lock_inactive">شاشة القفل: مش شغّالة — بعض الموبايلات (زي شاومي) مش بتسمح بخلفية حية على القفل</string>
+    <string name="setup_lock_unknown">شاشة القفل: الموبايل مش بيقول حالتها</string>
+    <string name="setup_notifications_title">2. إذن الإشعارات</string>
+    <string name="setup_notifications_body">علشان الساعة تطلع لفوق وتصغر لما توصل إشعارات. التطبيق بيعرف عددها بس، ومش بيقرا محتواها.</string>
+    <string name="setup_notifications_action">افتح إذن الإشعارات</string>
+    <string name="setup_restricted_action">السماح بالإعدادات المقيّدة</string>
+    <string name="setup_restricted_steps">لو الإذن مقفول: حاول تفعّله مرة، بعدين افتح «السماح بالإعدادات المقيّدة» من ⋮ في معلومات التطبيق، وارجع فعّله.</string>
+    <string name="setup_listener_waiting">الإذن متفعّل، والخدمة لسه بتتوصل… لو طوّلت، اقفل الإذن وافتحه تاني.</string>
+    <string name="setup_alarms_title">3. المنبّهات والتذكيرات</string>
+    <string name="setup_alarms_body">مطلوب بس للمدد الأقل من 15 دقيقة علشان التوقيت يبقى مظبوط.</string>
+    <string name="setup_alarms_action">افتح إذن المنبّهات</string>
+    <string name="setup_battery_title">4. البطارية</string>
+    <string name="setup_battery_body">علشان التبديل ما يقفش في الخلفية. الخلفية الحية نفسها بتقف تلقائيًا لما الشاشة تتقفل.</string>
+    <string name="setup_battery_action">إلغاء قيود البطارية</string>
+    <string name="setup_autostart_action">معلومات التطبيق (التشغيل التلقائي)</string>
+    <string name="setup_autostart_note">على شاومي وريدمي: فعّل كمان «التشغيل التلقائي» من معلومات التطبيق.</string>
+    <string name="setup_system_clock_title">عن ساعة النظام</string>
+    <string name="setup_system_clock_body">أندرويد مش بيسمح لأي تطبيق يخفي ساعة القفل الأصلية، فهتفضل ظاهرة فوق ساعتنا. صغّرها من إعدادات شاشة القفل لو موبايلك بيسمح، أو حرّك ساعتنا بشريط المكان.</string>
+    <string name="setup_open_failed">مقدرتش أفتح الصفحة دي على موبايلك</string>
+</resources>
